@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground | Interactive APIs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1 class="title">Public API <span class="accent">Playground</span></h1>
+            <p class="subtitle">Explore world-class APIs in one seamless interface.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="api-grid">
+            <!-- Dog Finder Section -->
+            <section class="api-card glass" id="dog-finder">
+                <div class="card-header">
+                    <div class="icon-box">🐶</div>
+                    <h2>Dog Finder</h2>
+                </div>
+                <div class="card-body">
+                    <div id="dog-display" class="display-area">
+                        <img src="" alt="Dog Image" id="dog-img" class="result-img hidden">
+                        <p id="dog-breed" class="result-text"></p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button id="get-dog-btn" class="btn btn-primary">Get Dog</button>
+                    <button id="copy-dog-url-btn" class="btn btn-secondary hidden">Copy URL</button>
+                </div>
+            </section>
+
+            <!-- Joke Generator Section -->
+            <section class="api-card glass" id="joke-generator">
+                <div class="card-header">
+                    <div class="icon-box">😂</div>
+                    <h2>Joke Generator</h2>
+                </div>
+                <div class="card-body">
+                    <div id="joke-display" class="display-area">
+                        <p id="joke-setup" class="setup-text"></p>
+                        <p id="joke-punchline" class="punchline-text hidden"></p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button id="get-joke-btn" class="btn btn-primary">Get Joke</button>
+                    <button id="next-joke-btn" class="btn btn-secondary hidden">Next Joke</button>
+                </div>
+            </section>
+
+            <!-- Random User Section -->
+            <section class="api-card glass" id="user-profile">
+                <div class="card-header">
+                    <div class="icon-box">👤</div>
+                    <h2>User Profiles</h2>
+                </div>
+                <div class="card-body">
+                    <div id="user-display" class="display-area">
+                        <img src="" alt="Profile Picture" id="user-img" class="profile-img hidden">
+                        <div class="user-info">
+                            <h3 id="user-name" class="user-name"></h3>
+                            <p id="user-email" class="user-email"></p>
+                            <p id="user-country" class="user-country"></p>
+                            <p id="user-details" class="user-details"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button id="get-user-btn" class="btn btn-primary">Get User</button>
+                </div>
+            </section>
+
+            <!-- JSONPlaceholder Section -->
+            <section class="api-card glass" id="json-posts">
+                <div class="card-header">
+                    <div class="icon-box">📝</div>
+                    <h2>Post Explorer</h2>
+                </div>
+                <div class="card-body">
+                    <div id="posts-display" class="display-area scroll-y">
+                        <div id="posts-list" class="posts-list">
+                            <!-- Posts will be injected here -->
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button id="get-posts-btn" class="btn btn-primary">Refresh Posts</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Built with Antigravity AI | 2026</p>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="overlay hidden">
+        <div class="loader"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
